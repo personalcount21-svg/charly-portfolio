@@ -10,15 +10,31 @@
 
     <!-- Navbar Compartida -->
     <header class="navbar">
-        <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">CHARLY.</a></div>
-        <nav>
-<ul class="nav-links">
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="photos.html">PHOTOS</a></li>
-    <li><a href="designs.html">DESIGNS</a></li>
-    <li><a href="about.html">ABOUT</a></li>
-    <li><a href="contact.html">CONTACT</a></li>
-</ul>
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+        </div>
+
+        <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
+            <svg class="shutter-icon" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="18" r="14"></circle>
+                <circle cx="18" cy="18" r="5"></circle>
+                <line class="shutter-blade" x1="18" y1="4" x2="25" y2="14.5"></line>
+                <line class="shutter-blade" x1="30.1" y1="11" x2="22.8" y2="16.2"></line>
+                <line class="shutter-blade" x1="30.1" y1="25" x2="19.5" y2="22.7"></line>
+                <line class="shutter-blade" x1="18" y1="32" x2="11" y2="21.5"></line>
+                <line class="shutter-blade" x1="5.9" y1="25" x2="13.2" y2="19.8"></line>
+                <line class="shutter-blade" x1="5.9" y1="11" x2="16.5" y2="13.3"></line>
+            </svg>
+        </button>
+
+        <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="photos.html">PHOTOS</a></li>
+                <li><a href="designs.html">DESIGN</a></li>
+                <li><a href="about.html" class="active">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
         </nav>
     </header>
 
@@ -31,19 +47,19 @@
                 <p class="description">
                     Soy Carlos Ávila (Charly), creador visual independiente con base en Manta, Ecuador. Mi trabajo se centra en la fotografía de retrato, moda, conceptual y gastronómica, buscando siempre una narrativa con estética cinematográfica y atención milimétrica en cada detalle de iluminación y color.
                 </p>
-                <p class="description" style="margin-top: 1rem;">
+                <p class="description" style="margin-top: -1.25rem;">
                     Actualmente combino mi pasión por la imagen con la dirección estratégica en marketing y desarrollo de marca. Si tienes un proyecto en mente o buscas elevar la identidad visual de tu marca, hablemos.
                 </p>
 
                 <!-- Llamada a la Acción (CTA) de Contacto Limpia -->
-<div class="cta-container" style="margin-top: 2.5rem;">
-    <a href="mailto:sornozacarlos77@gmail.com" class="btn-explore">Iniciar Proyecto</a>
-</div>
+                <div class="cta-container">
+                    <a href="mailto:sornozacarlos77@gmail.com" class="btn-explore">Iniciar Proyecto</a>
+                </div>
             </div>
 
             <!-- Contenedor para tu foto o el setup -->
             <div class="about-image-container">
-<img src="assets/images/retrato.jpg" alt="Carlos Ávila - Creador Visual" class="hero-photo">
+                <img src="assets/images/retrato.jpg" alt="Carlos Ávila - Creador Visual" class="hero-photo">
             </div>
         </div>
     </main>
@@ -52,9 +68,10 @@
     <footer class="footer">
         <p>© 2026 CHARLY. Todos los derechos reservados.</p>
         <div class="social-links">
-            <a href="https://www.instagram.com/charly.ph.arg/" target="_blank">Instagram</a>
+            <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
 </html>

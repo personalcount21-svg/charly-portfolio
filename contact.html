@@ -7,60 +7,77 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-<div class="logo">
-    <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
-</div>
-<nav>
-<ul class="nav-links">
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="photos.html">PHOTOS</a></li>
-    <li><a href="designs.html">DESIGNS</a></li>
-    <li><a href="about.html">ABOUT</a></li>
-    <li><a href="contact.html">CONTACT</a></li>
-</ul>
-        </nav>
-    </header>
+<header class="navbar">
+    <div class="logo">
+        <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+    </div>
 
-    <main style="margin-top: 100px; padding: 0 5%; flex-grow: 1; display: flex; flex-direction: column; align-items: center;">
-        <div style="text-align: center; margin-bottom: 4rem;">
-            <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: 500;">trabajemos juntos.</h1>
-            <p style="color: var(--text-muted);">¿Tienes un proyecto en mente? Hablemos.</p>
-        </div>
-        
-        <div style="display: flex; flex-wrap: wrap; gap: 4rem; width: 100%; max-width: 900px; justify-content: space-between;">
-            <!-- Información -->
-            <div style="flex: 1; min-width: 250px;">
-                <h2 style="font-size: 1.2rem; margin-bottom: 1.5rem; border-bottom: 1px solid #222; padding-bottom: 0.5rem;">Información de contacto</h2>
-                <p style="margin-bottom: 1.5rem;">
-                    <strong style="color: var(--text-muted); display: block; margin-bottom: 0.2rem;">Email:</strong>
-                    sornozacarlos77@gmail.com
-                </p>
-                <p>
-                    <strong style="color: var(--text-muted); display: block; margin-bottom: 0.2rem;">Instagram:</strong>
-                    @charly.ph.arg
-                </p>
-            </div>
+    <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
+        <svg class="shutter-icon" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="18" r="14"></circle>
+            <circle cx="18" cy="18" r="5"></circle>
+            <line class="shutter-blade" x1="18" y1="4" x2="25" y2="14.5"></line>
+            <line class="shutter-blade" x1="30.1" y1="11" x2="22.8" y2="16.2"></line>
+            <line class="shutter-blade" x1="30.1" y1="25" x2="19.5" y2="22.7"></line>
+            <line class="shutter-blade" x1="18" y1="32" x2="11" y2="21.5"></line>
+            <line class="shutter-blade" x1="5.9" y1="25" x2="13.2" y2="19.8"></line>
+            <line class="shutter-blade" x1="5.9" y1="11" x2="16.5" y2="13.3"></line>
+        </svg>
+    </button>
 
-            <!-- Formulario -->
-            <div style="flex: 2; min-width: 300px;">
-        <form action="https://formspree.io/f/xoeeywpd" method="POST" style="display: flex; flex-direction: column; gap: 1.5rem;">
-    <input type="text" name="nombre" placeholder="Tu nombre" style="background: transparent; border: 1px solid #333; padding: 1rem; color: var(--text-main);">
-    <input type="email" name="email" placeholder="Tu correo electrónico" style="background: transparent; border: 1px solid #333; padding: 1rem; color: var(--text-main);">
-    <input type="text" name="asunto" placeholder="Asunto (Ej: Retrato, Branding)" style="background: transparent; border: 1px solid #333; padding: 1rem; color: var(--text-main);">
-    <textarea name="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..." style="background: transparent; border: 1px solid #333; padding: 1rem; color: var(--text-main);"></textarea>
-    <button type="submit" class="btn-explore" style="border: none; cursor: pointer; align-self: flex-start;">SEND MESSAGE →</button>
-</form>
-            </div>
-        </div>
-    </main>
+    <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="photos.html">PHOTOS</a></li>
+            <li><a href="designs.html">DESIGN</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html" class="active">CONTACT</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <footer class="footer">
-        <p>&copy; 2026 CHARLY. All rights reserved.</p>
-        <div class="social-links">
-            <a href="https://instagram.com/charly.ph.arg" target="_blank">Instagram</a>
-            <a href="mailto:sornozacarlos77@gmail.com">Email</a>
+<main style="margin-top: 110px; padding: 0 5% 4rem; flex-grow: 1; display: flex; flex-direction: column; align-items: center;">
+    <div style="text-align: center; margin-bottom: 3.5rem;">
+        <span class="subtitle">CONTACTO</span>
+        <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-main);">Trabajemos juntos.</h1>
+        <p style="color: var(--text-muted);">¿Tienes un proyecto en mente? Hablemos.</p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 4rem; width: 100%; max-width: 900px; justify-content: space-between;">
+        <!-- Información -->
+        <div style="flex: 1; min-width: 250px;">
+            <h2 style="font-size: 1.2rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; color: var(--text-main);">Información de contacto</h2>
+            <p style="margin-bottom: 1.5rem;">
+                <strong style="color: var(--text-muted); display: block; margin-bottom: 0.2rem;">Email:</strong>
+                <a href="mailto:sornozacarlos77@gmail.com" style="color: var(--text-main); text-decoration: none;">sornozacarlos77@gmail.com</a>
+            </p>
+            <p>
+                <strong style="color: var(--text-muted); display: block; margin-bottom: 0.2rem;">Instagram:</strong>
+                <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer" style="color: var(--text-main); text-decoration: none;">@charly.ph.arg</a>
+            </p>
         </div>
-    </footer>
+
+        <!-- Formulario -->
+        <div style="flex: 2; min-width: 300px;">
+            <form action="https://formspree.io/f/xoeeywpd" method="POST" style="display: flex; flex-direction: column; gap: 1.25rem;">
+                <input type="text" name="nombre" placeholder="Tu nombre" required style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.95rem 1rem; color: var(--text-main); font-family: var(--font-main); font-size: 0.95rem;">
+                <input type="email" name="email" placeholder="Tu correo electrónico" required style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.95rem 1rem; color: var(--text-main); font-family: var(--font-main); font-size: 0.95rem;">
+                <input type="text" name="asunto" placeholder="Asunto (Ej: Retrato, Branding)" style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.95rem 1rem; color: var(--text-main); font-family: var(--font-main); font-size: 0.95rem;">
+                <textarea name="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..." required style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.95rem 1rem; color: var(--text-main); font-family: var(--font-main); font-size: 0.95rem; resize: vertical;"></textarea>
+                <button type="submit" class="btn-explore" style="border: none; cursor: pointer; align-self: flex-start;">SEND MESSAGE →</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <p>© 2026 CHARLY. All rights reserved.</p>
+    <div class="social-links">
+        <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:sornozacarlos77@gmail.com">Email</a>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>

@@ -7,20 +7,34 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-        <div class="logo">
-            <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
-        </div>
-<nav>
-<ul class="nav-links">
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="photos.html">PHOTOS</a></li>
-    <li><a href="designs.html">DESIGNS</a></li>
-    <li><a href="about.html">ABOUT</a></li>
-    <li><a href="contact.html">CONTACT</a></li>
-</ul>
-        </nav>
-    </header>
+<header class="navbar">
+  <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+  </div>
+
+  <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
+    <svg class="shutter-icon" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="18" cy="18" r="14"></circle>
+      <circle cx="18" cy="18" r="5"></circle>
+      <line class="shutter-blade" x1="18" y1="4" x2="25" y2="14.5"></line>
+      <line class="shutter-blade" x1="30.1" y1="11" x2="22.8" y2="16.2"></line>
+      <line class="shutter-blade" x1="30.1" y1="25" x2="19.5" y2="22.7"></line>
+      <line class="shutter-blade" x1="18" y1="32" x2="11" y2="21.5"></line>
+      <line class="shutter-blade" x1="5.9" y1="25" x2="13.2" y2="19.8"></line>
+      <line class="shutter-blade" x1="5.9" y1="11" x2="16.5" y2="13.3"></line>
+    </svg>
+  </button>
+
+  <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="photos.html">PHOTOS</a></li>
+      <li><a href="designs.html">DESIGN</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
 
     <main class="photos-section" style="margin-top: 100px; padding: 0 5%; flex-grow: 1;">
         <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: 500;">Selected Works.</h1>
@@ -40,97 +54,97 @@
         <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
             
             <!-- Fotografías de Portraits -->
-            <img src="assets/images/retrato1.jpg" alt="Retrato 1" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato2.jpg" alt="Retrato 2" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato3.jpg" alt="Retrato 3" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato4.jpg" alt="Retrato 4" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato5.jpg" alt="Retrato 5" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato6.jpg" alt="Retrato 6" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato7.jpg" alt="Retrato 7" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato8.jpg" alt="Retrato 8" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato9.jpg" alt="Retrato 9" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato10.jpg" alt="Retrato 10" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
-            <img src="assets/images/retrato11.jpg" alt="Retrato 11" loading="lazy" class="gallery-photo photo-item" data-category="portraits">
+            <img src="assets/images/retrato1.jpg" alt="Retrato 1" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato2.jpg" alt="Retrato 2" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato3.jpg" alt="Retrato 3" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato4.jpg" alt="Retrato 4" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato5.jpg" alt="Retrato 5" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato6.jpg" alt="Retrato 6" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato7.jpg" alt="Retrato 7" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato8.jpg" alt="Retrato 8" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato9.jpg" alt="Retrato 9" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato10.jpg" alt="Retrato 10" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
+            <img src="assets/images/retrato11.jpg" alt="Retrato 11" loading="lazy" class="gallery-photo photo-item" data-category="portraits" data-desc="Serie de retratos · Carlos Ávila">
 
             <!-- Fotografías de Conceptual -->
-            <img src="assets/images/conceptual (1).jpg" alt="Conceptual 1" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (2).jpg" alt="Conceptual 2" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (3).jpg" alt="Conceptual 3" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (4).jpg" alt="Conceptual 4" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (5).jpg" alt="Conceptual 5" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (6).jpg" alt="Conceptual 6" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (7).jpg" alt="Conceptual 7" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (8).jpg" alt="Conceptual 8" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (9).jpg" alt="Conceptual 9" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
-            <img src="assets/images/conceptual (10).jpg" alt="Conceptual 10" loading="lazy" class="gallery-photo photo-item" data-category="conceptual">
+            <img src="assets/images/conceptual (1).jpg" alt="Conceptual 1" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (2).jpg" alt="Conceptual 2" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (3).jpg" alt="Conceptual 3" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (4).jpg" alt="Conceptual 4" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (5).jpg" alt="Conceptual 5" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (6).jpg" alt="Conceptual 6" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (7).jpg" alt="Conceptual 7" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (8).jpg" alt="Conceptual 8" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (9).jpg" alt="Conceptual 9" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
+            <img src="assets/images/conceptual (10).jpg" alt="Conceptual 10" loading="lazy" class="gallery-photo photo-item" data-category="conceptual" data-desc="Fotografía conceptual · Carlos Ávila">
 
             <!-- Fotografías de Sport -->
-            <img src="assets/images/deporte (1).jpg" alt="Deporte 1" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (2).jpg" alt="Deporte 2" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (3).jpg" alt="Deporte 3" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (4).jpg" alt="Deporte 4" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (5).jpg" alt="Deporte 5" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (6).jpg" alt="Deporte 6" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (7).jpg" alt="Deporte 7" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (8).jpg" alt="Deporte 8" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (9).jpg" alt="Deporte 9" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (10).jpg" alt="Deporte 10" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (11).jpg" alt="Deporte 11" loading="lazy" class="gallery-photo photo-item" data-category="sport">
-            <img src="assets/images/deporte (12).jpg" alt="Deporte 12" loading="lazy" class="gallery-photo photo-item" data-category="sport">
+            <img src="assets/images/deporte (1).jpg" alt="Deporte 1" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (2).jpg" alt="Deporte 2" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (3).jpg" alt="Deporte 3" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (4).jpg" alt="Deporte 4" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (5).jpg" alt="Deporte 5" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (6).jpg" alt="Deporte 6" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (7).jpg" alt="Deporte 7" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (8).jpg" alt="Deporte 8" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (9).jpg" alt="Deporte 9" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (10).jpg" alt="Deporte 10" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (11).jpg" alt="Deporte 11" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
+            <img src="assets/images/deporte (12).jpg" alt="Deporte 12" loading="lazy" class="gallery-photo photo-item" data-category="sport" data-desc="Fotografía deportiva · Carlos Ávila">
 
             <!-- Fotografías de Fashion (17 imágenes) -->
-            <img src="assets/images/fashion (1).jpg" alt="Fashion 1" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (2).jpg" alt="Fashion 2" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (3).jpg" alt="Fashion 3" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (4).jpg" alt="Fashion 4" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (5).jpg" alt="Fashion 5" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (6).jpg" alt="Fashion 6" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (7).jpg" alt="Fashion 7" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (8).jpg" alt="Fashion 8" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (9).jpg" alt="Fashion 9" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (10).jpg" alt="Fashion 10" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (11).jpg" alt="Fashion 11" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (12).jpg" alt="Fashion 12" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (13).jpg" alt="Fashion 13" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (14).jpg" alt="Fashion 14" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (15).jpg" alt="Fashion 15" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (16).jpg" alt="Fashion 16" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
-            <img src="assets/images/fashion (17).jpg" alt="Fashion 17" loading="lazy" class="gallery-photo photo-item" data-category="fashion">
+            <img src="assets/images/fashion (1).jpg" alt="Fashion 1" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (2).jpg" alt="Fashion 2" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (3).jpg" alt="Fashion 3" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (4).jpg" alt="Fashion 4" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (5).jpg" alt="Fashion 5" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (6).jpg" alt="Fashion 6" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (7).jpg" alt="Fashion 7" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (8).jpg" alt="Fashion 8" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (9).jpg" alt="Fashion 9" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (10).jpg" alt="Fashion 10" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (11).jpg" alt="Fashion 11" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (12).jpg" alt="Fashion 12" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (13).jpg" alt="Fashion 13" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (14).jpg" alt="Fashion 14" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (15).jpg" alt="Fashion 15" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (16).jpg" alt="Fashion 16" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
+            <img src="assets/images/fashion (17).jpg" alt="Fashion 17" loading="lazy" class="gallery-photo photo-item" data-category="fashion" data-desc="Editorial y moda · Carlos Ávila">
 
-            <!-- Banner de Próximamente para la sección restante (Gastronomy) -->
-<!-- Fotografías de Gastronomy -->
-            <img src="assets/images/gastro (1).jpg" alt="Gastronomía 1" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (1)_1.jpg" alt="Gastronomía 2" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (2).jpg" alt="Gastronomía 3" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (2)_1.jpg" alt="Gastronomía 4" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (3).jpg" alt="Gastronomía 5" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (3)_1.jpg" alt="Gastronomía 6" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (4).jpg" alt="Gastronomía 7" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (4)_1.jpg" alt="Gastronomía 8" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (5).jpg" alt="Gastronomía 9" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (5)_1.jpg" alt="Gastronomía 10" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (6).jpg" alt="Gastronomía 11" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (6)_1.jpg" alt="Gastronomía 12" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (7).jpg" alt="Gastronomía 13" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (7)_1.jpg" alt="Gastronomía 14" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (8).jpg" alt="Gastronomía 15" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (9).jpg" alt="Gastronomía 16" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (10).jpg" alt="Gastronomía 17" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro (11).jpg" alt="Gastronomía 18" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-<!-- Fotografías de Gastronomía - Serie Burgers (Gastro12) -->
-            <img src="assets/images/gastro12 (1).jpg" alt="Burger 1" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (2).jpg" alt="Burger 2" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (3).jpg" alt="Burger 3" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (4).jpg" alt="Burger 4" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (5).jpg" alt="Burger 5" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (6).jpg" alt="Burger 6" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (7).jpg" alt="Burger 7" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (8).jpg" alt="Burger 8" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (9).jpg" alt="Burger 9" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (10).jpg" alt="Burger 10" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (11).jpg" alt="Burger 11" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (12).jpg" alt="Burger 12" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
-            <img src="assets/images/gastro12 (13).jpg" alt="Burger 13" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy">
+            <!-- Fotografías de Gastronomy -->
+            <img src="assets/images/gastro (1).jpg" alt="Gastronomía 1" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (1)_1.jpg" alt="Gastronomía 2" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (2).jpg" alt="Gastronomía 3" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (2)_1.jpg" alt="Gastronomía 4" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (3).jpg" alt="Gastronomía 5" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (3)_1.jpg" alt="Gastronomía 6" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (4).jpg" alt="Gastronomía 7" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (4)_1.jpg" alt="Gastronomía 8" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (5).jpg" alt="Gastronomía 9" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (5)_1.jpg" alt="Gastronomía 10" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (6).jpg" alt="Gastronomía 11" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (6)_1.jpg" alt="Gastronomía 12" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (7).jpg" alt="Gastronomía 13" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (7)_1.jpg" alt="Gastronomía 14" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (8).jpg" alt="Gastronomía 15" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (9).jpg" alt="Gastronomía 16" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (10).jpg" alt="Gastronomía 17" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+            <img src="assets/images/gastro (11).jpg" alt="Gastronomía 18" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Fotografía gastronómica · Carlos Ávila">
+
+            <!-- Fotografías de Gastronomía - Serie Burgers (Gastro12) -->
+            <img src="assets/images/gastro12 (1).jpg" alt="Burger 1" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (2).jpg" alt="Burger 2" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (3).jpg" alt="Burger 3" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (4).jpg" alt="Burger 4" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (5).jpg" alt="Burger 5" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (6).jpg" alt="Burger 6" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (7).jpg" alt="Burger 7" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (8).jpg" alt="Burger 8" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (9).jpg" alt="Burger 9" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (10).jpg" alt="Burger 10" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (11).jpg" alt="Burger 11" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (12).jpg" alt="Burger 12" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
+            <img src="assets/images/gastro12 (13).jpg" alt="Burger 13" loading="lazy" class="gallery-photo photo-item" data-category="gastronomy" data-desc="Serie Burgers · Fotografía gastronómica">
         </div>
     </main>
 
@@ -141,11 +155,6 @@
             <a href="mailto:sornozacarlos77@gmail.com">Email</a>
         </div>
     </footer>
-
-    <!-- Visor de imagen ampliada (Lightbox) -->
-    <div id="lightbox" style="display: none; position: fixed; z-index: 999; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); justify-content: center; align-items: center; cursor: pointer;">
-        <img id="lightbox-img" src="" alt="Ampliada" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 4px; box-shadow: 0 0 20px rgba(0,0,0,0.8);">
-    </div>
 
     <script src="js/main.js"></script>
 </body>

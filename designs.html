@@ -1,51 +1,232 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Designs | CHARLY.</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design | CHARLY.</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- Navbar Compartida -->
-    <header class="navbar">
-        <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">CHARLY.</a></div>
-<nav>
-<ul class="nav-links">
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="photos.html">PHOTOS</a></li>
-    <li><a href="designs.html">DESIGNS</a></li>
-    <li><a href="about.html">ABOUT</a></li>
-    <li><a href="contact.html">CONTACT</a></li>
-</ul>
-        </nav>
-    </header>
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+  </div>
 
-    <!-- Contenido Principal: Designs / Próximamente -->
-    <main style="flex-grow: 1; display: flex; align-items: center; justify-content: center; padding: 0 5%; margin-top: 100px;">
-        <div style="width: 100%; max-width: 800px; text-align: center;">
-            
-            <!-- Banner de Próximamente Estilizado -->
-            <div class="coming-soon-banner" style="padding: 5rem 2rem; background-color: #111; color: #f5f5f5; border: 1px solid #222;">
-                <span class="subtitle" style="display: block; margin-bottom: 1rem;">KÁKTOS / Identidad Visual</span>
-                <h2 style="font-size: 3rem; font-weight: 500; letter-spacing: 3px; margin-bottom: 1rem;">PRÓXIMAMENTE</h2>
-                <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 500px; margin: 0 auto 2rem auto;">
-                    Estamos preparando el espacio para mostrar proyectos de branding, identidad visual, vectorización y diseño conceptual.
-                </p>
-                <a href="about.html" class="btn-explore" style="display: inline-block;">Conocer más del estudio</a>
-            </div>
+  <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
+    <svg class="shutter-icon" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="18" cy="18" r="14"></circle>
+      <circle cx="18" cy="18" r="5"></circle>
+      <line class="shutter-blade" x1="18" y1="4" x2="25" y2="14.5"></line>
+      <line class="shutter-blade" x1="30.1" y1="11" x2="22.8" y2="16.2"></line>
+      <line class="shutter-blade" x1="30.1" y1="25" x2="19.5" y2="22.7"></line>
+      <line class="shutter-blade" x1="18" y1="32" x2="11" y2="21.5"></line>
+      <line class="shutter-blade" x1="5.9" y1="25" x2="13.2" y2="19.8"></line>
+      <line class="shutter-blade" x1="5.9" y1="11" x2="16.5" y2="13.3"></line>
+    </svg>
+  </button>
 
+  <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="photos.html">PHOTOS</a></li>
+      <li><a href="designs.html">DESIGN</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- SECCIÓN DESIGN: LOGOS & MOCKUPS -->
+  <main class="design-section">
+    <div class="design-header">
+      <span class="subtitle">PORTAFOLIO</span>
+      <h1 class="design-title">DESIGN</h1>
+      <p class="description">Mockups, logotipos y piezas de identidad visual.</p>
+
+      <div class="design-filters">
+        <button class="design-filter-btn active" data-filter="all">Todos</button>
+        <button class="design-filter-btn" data-filter="mockup">Mockups</button>
+        <button class="design-filter-btn" data-filter="logo">Logos</button>
+      </div>
+    </div>
+
+    <div class="design-grid">
+
+      <!-- ================= MOCKUPS (.jpg) ================= -->
+      <article class="design-card" data-type="mockup" data-desc="Mockup de aplicación visual para Genki en gorra.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (1).jpg" alt="Mockup Genki Gorra" loading="lazy">
         </div>
-    </main>
-
-    <!-- Footer Compartido -->
-    <footer class="footer">
-        <p>© 2026 CHARLY. Todos los derechos reservados.</p>
-        <div class="social-links">
-            <a href="https://www.instagram.com/charly.ph.arg/" target="_blank">Instagram</a>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Genki</span>
+          <h2 class="design-name">Gorra Genki</h2>
         </div>
-    </footer>
+      </article>
 
+      <article class="design-card" data-type="mockup" data-desc="Mockup de señalética y presencia de marca para Genki.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (2).jpg" alt="Mockup Genki Señalética" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Genki</span>
+          <h2 class="design-name">Cartel Genki</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de bolsa de presentación para Dara.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (3).jpg" alt="Mockup Dara Bolsa" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Dara</span>
+          <h2 class="design-name">Bolsa Dara</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de caja y empaque para Dara.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (4).jpg" alt="Mockup Dara Caja" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Dara</span>
+          <h2 class="design-name">Caja Dara</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de envase/botella para Dara.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (5).jpg" alt="Mockup Dara Botella" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Dara</span>
+          <h2 class="design-name">Botella Dara</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de taza promocional para Genki.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (6).jpg" alt="Mockup Genki Taza" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Genki</span>
+          <h2 class="design-name">Taza Genki</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de empaque para Genki.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (7).jpg" alt="Mockup Genki Empaque" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Genki</span>
+          <h2 class="design-name">Empaque Genki</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="mockup" data-desc="Mockup de detalle sobre tela/seda para Dara.">
+        <div class="design-thumb">
+          <img src="assets/images/diseños (8).jpg" alt="Mockup Dara Seda" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Mockup · Dara</span>
+          <h2 class="design-name">Seda Dara</h2>
+        </div>
+      </article>
+
+      <!-- ================= LOGOS & VARIANTES (.png) ================= -->
+      <article class="design-card" data-type="logo" data-desc="Isotipo / ícono principal de identidad visual para Genki.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (1).png" alt="Logo Genki Ícono" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Genki</span>
+          <h2 class="design-name">Logo Genki Ícono</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Versión tipográfica de marca para Genki.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (2).png" alt="Logo Genki Tipográfico" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Genki</span>
+          <h2 class="design-name">Logo Genki Tipográfico</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Logotipo completo con símbolo y rotulación para Genki.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (3).png" alt="Logo Genki Completo" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Genki</span>
+          <h2 class="design-name">Logo Genki Completo</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Variante gráfica de identidad para Genki.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (4).png" alt="Logo Genki Variante" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Genki</span>
+          <h2 class="design-name">Logo Genki Variante</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Propuesta de logotipo con elemento floral y contorno para Dara.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (9).png" alt="Logo Dara Flor y Rostro" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Dara</span>
+          <h2 class="design-name">Logo Dara Flor y Rostro</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Variante en línea dorada para Dara.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (10).png" alt="Logo Dara Línea Dorada" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Dara</span>
+          <h2 class="design-name">Logo Dara Línea Dorada</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Identidad principal Dara Cosmetóloga.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (11).png" alt="Logo Dara Cosmetóloga" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Dara</span>
+          <h2 class="design-name">Logo Dara Cosmetóloga</h2>
+        </div>
+      </article>
+
+      <article class="design-card" data-type="logo" data-desc="Versión minimalista de marca para Dara.">
+        <div class="design-thumb logo-thumb">
+          <img src="assets/images/diseños (12).png" alt="Logo Dara Minimal" loading="lazy">
+        </div>
+        <div class="design-meta">
+          <span class="design-tag">Logo · Dara</span>
+          <h2 class="design-name">Logo Dara Minimal</h2>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Carlos Ávila. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="https://instagram.com/charly.ph.arg" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

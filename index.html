@@ -10,22 +10,37 @@
     <!-- Navegación Superior -->
     <header class="navbar">
         <div class="logo">
-    <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
-</div>
- <nav>
-<ul class="nav-links">
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="photos.html">PHOTOS</a></li>
-    <li><a href="designs.html">DESIGNS</a></li>
-    <li><a href="about.html">ABOUT</a></li>
-    <li><a href="contact.html">CONTACT</a></li>
-</ul>
+            <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+        </div>
+
+        <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
+            <svg class="shutter-icon" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="18" r="14"></circle>
+                <circle cx="18" cy="18" r="5"></circle>
+                <!-- Aspas del obturador -->
+                <line class="shutter-blade" x1="18" y1="4" x2="25" y2="14.5"></line>
+                <line class="shutter-blade" x1="30.1" y1="11" x2="22.8" y2="16.2"></line>
+                <line class="shutter-blade" x1="30.1" y1="25" x2="19.5" y2="22.7"></line>
+                <line class="shutter-blade" x1="18" y1="32" x2="11" y2="21.5"></line>
+                <line class="shutter-blade" x1="5.9" y1="25" x2="13.2" y2="19.8"></line>
+                <line class="shutter-blade" x1="5.9" y1="11" x2="16.5" y2="13.3"></line>
+            </svg>
+        </button>
+
+        <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="photos.html">PHOTOS</a></li>
+                <li><a href="designs.html">DESIGN</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
         </nav>
     </header>
 
     <!-- Presentación Principal (HOME) -->
     <main class="hero-section">
-       <div class="hero-image-container">
+        <div class="hero-image-container">
             <img src="assets/images/retrato.jpg" alt="Retrato de Carlos Ávila" class="hero-photo">
         </div>
         <div class="hero-text">
@@ -34,16 +49,16 @@
             <p class="description">
                 Capturando historias, emociones y perspectivas a través de una lente cinematográfica.
             </p>
-            <a href="photos.html" class="btn-explore">EXPLORE MY WORK &rarr;</a>
+            <a href="photos.html" class="btn-explore">EXPLORE MY WORK →</a>
         </div>
     </main>
 
     <!-- Pie de página compartido -->
     <footer class="footer">
-        <p>&copy; 2026 CHARLY. All rights reserved.</p>
+        <p>© 2026 CHARLY. All rights reserved.</p>
         <div class="social-links">
-<a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
-<a href="mailto:sornozacarlos77@gmail.com">Email</a>
+            <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="mailto:sornozacarlos77@gmail.com">Email</a>
         </div>
     </footer>
 
