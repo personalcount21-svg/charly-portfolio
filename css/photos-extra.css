@@ -1,0 +1,75 @@
+/* Estilos de la página de fotos (reemplazan los estilos en línea).
+   Se carga DESPUÉS de style.css. Usa tus variables --text-main y --text-muted.
+   El filtro y el zoom los maneja js/main.js, así que aquí no se tocan las fotos. */
+
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.photos-section {
+    margin-top: 100px;
+    padding: 0 5%;
+    flex-grow: 1;
+}
+
+.photos-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.photos-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+/* Filtros */
+.gallery-filters {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: none;
+    color: var(--text-muted);
+    border: 1px solid #333;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    border-radius: 20px;
+    font: inherit;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+}
+
+/* Estado inicial del botón TODAS (después de un clic, main.js aplica sus propios colores) */
+.filter-btn.is-active {
+    color: var(--text-main);
+    border-color: var(--text-main);
+}
+
+.filter-btn:focus-visible {
+    outline: 2px solid var(--text-main);
+    outline-offset: 3px;
+}
+
+/* Cuadrícula */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem;
+    }
+
+    .filter-btn {
+        padding: 0.45rem 1rem;
+    }
+}

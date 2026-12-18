@@ -3,14 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CHARLY. | Photographer & Visual Creator</title>
+    <title>CHARLY. | Fotógrafo y creador visual en Manta, Ecuador</title>
+    <meta name="description" content="Charly (Carlos Ávila), fotógrafo y creador visual en Manta, Ecuador. Retrato, moda, conceptual, gastronomía e identidad visual de marca.">
+
+    <!-- Vista previa al compartir el enlace (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CHARLY. | Fotógrafo y creador visual">
+    <meta property="og:description" content="Historias, emociones y perspectivas a través de una lente cinematográfica.">
+    <meta property="og:image" content="https://personalcount21-svg.github.io/charly-portfolio/assets/images/retrato.jpg">
+    <meta property="og:url" content="https://personalcount21-svg.github.io/charly-portfolio/index.html">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home-extra.css">
 </head>
 <body>
-    <!-- Navegación Superior -->
+    <!-- Navegación superior -->
     <header class="navbar">
         <div class="logo">
-            <a href="index.html" style="text-decoration: none; color: inherit;">CHARLY.</a>
+            <a href="index.html" class="logo-link">CHARLY.</a>
         </div>
 
         <button type="button" id="shutter-toggle" class="shutter-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="shutter-menu">
@@ -27,41 +37,112 @@
             </svg>
         </button>
 
-        <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+        <nav id="shutter-menu" class="shutter-menu" aria-label="Menú principal" aria-hidden="true">
             <ul class="nav-links">
-                <li><a href="index.html" class="active">HOME</a></li>
-                <li><a href="photos.html">PHOTOS</a></li>
-                <li><a href="designs.html">DESIGN</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="index.html" class="active" aria-current="page">INICIO</a></li>
+                <li><a href="photos.html">FOTOS</a></li>
+                <li><a href="designs.html">DISEÑO</a></li>
+                <li><a href="about.html">SOBRE MÍ</a></li>
+                <li><a href="contact.html">CONTACTO</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Presentación Principal (HOME) -->
-    <main class="hero-section">
-        <div class="hero-image-container">
-            <img src="assets/images/retrato.jpg" alt="Retrato de Carlos Ávila" class="hero-photo">
-        </div>
-        <div class="hero-text">
-            <p class="subtitle">PHOTOGRAPHER & VISUAL CREATOR</p>
-            <h1 class="title">Hola! yo soy Charly.</h1>
-            <p class="description">
-                Capturando historias, emociones y perspectivas a través de una lente cinematográfica.
-            </p>
-            <a href="photos.html" class="btn-explore">EXPLORE MY WORK →</a>
-        </div>
+    <main>
+        <!-- Presentación principal -->
+        <section class="hero-section">
+            <div class="hero-image-container">
+                <img src="assets/images/retrato.jpg" alt="Retrato de Carlos Ávila, fotógrafo y creador visual" class="hero-photo" fetchpriority="high" decoding="async">
+            </div>
+            <div class="hero-text">
+                <p class="subtitle">FOTÓGRAFO Y CREADOR VISUAL · MANTA, ECUADOR</p>
+                <h1 class="title">¡Hola! Soy Charly.</h1>
+                <p class="description">
+                    Capturando historias, emociones y perspectivas a través de una lente cinematográfica.
+                </p>
+                <a href="photos.html" class="btn-explore">VER MI TRABAJO →</a>
+            </div>
+        </section>
+
+        <!-- Adelanto del portafolio: cambia estas 6 fotos por tus mejores -->
+        <section class="home-section" aria-labelledby="works-title">
+            <div class="section-head">
+                <p class="subtitle">PORTAFOLIO</p>
+                <h2 id="works-title" class="section-title">Trabajos seleccionados</h2>
+            </div>
+
+            <div class="works-grid">
+                <a href="photos.html" class="work-item">
+                    <img src="assets/images/fashion%20(1).jpg" alt="Fotografía de moda por Charly" loading="lazy" decoding="async">
+                    <span class="work-label">Moda</span>
+                </a>
+                <a href="photos.html" class="work-item">
+                    <img src="assets/images/retrato1.jpg" alt="Fotografía de retrato por Charly" loading="lazy" decoding="async">
+                    <span class="work-label">Retrato</span>
+                </a>
+                <a href="photos.html" class="work-item">
+                    <img src="assets/images/conceptual%20(1).jpg" alt="Fotografía conceptual por Charly" loading="lazy" decoding="async">
+                    <span class="work-label">Conceptual</span>
+                </a>
+                <a href="photos.html" class="work-item">
+                    <img src="assets/images/deporte%20(1).jpg" alt="Fotografía deportiva por Charly" loading="lazy" decoding="async">
+                    <span class="work-label">Deporte</span>
+                </a>
+                <a href="photos.html" class="work-item">
+                    <img src="assets/images/gastro%20(1).jpg" alt="Fotografía gastronómica por Charly" loading="lazy" decoding="async">
+                    <span class="work-label">Gastronomía</span>
+                </a>
+                <a href="designs.html" class="work-item">
+                    <img src="assets/images/dise%C3%B1os%20(1).jpg" alt="Mockup de gorra de la marca Genki" loading="lazy" decoding="async">
+                    <span class="work-label">Diseño</span>
+                </a>
+            </div>
+
+            <p class="section-more"><a href="photos.html" class="text-link">Ver toda la galería →</a></p>
+        </section>
+
+        <!-- Servicios -->
+        <section class="home-section" aria-labelledby="services-title">
+            <div class="section-head">
+                <p class="subtitle">SERVICIOS</p>
+                <h2 id="services-title" class="section-title">Cómo puedo ayudarte</h2>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3>Retrato y moda</h3>
+                    <p>Sesiones con dirección de luz y color cuidadas al detalle, con estética cinematográfica.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Gastronomía y producto</h3>
+                    <p>Fotografía que hace que tu menú o tu producto se vea tan bien como sabe.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Identidad visual</h3>
+                    <p>Logotipos, mockups y piezas de marca, junto con estrategia de marketing y desarrollo de marca.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Llamada a la acción -->
+        <section class="home-section cta-section" aria-labelledby="cta-title">
+            <h2 id="cta-title" class="section-title">¿Tienes un proyecto en mente?</h2>
+            <p class="cta-text">Cuéntame qué necesitas y lo conversamos.</p>
+            <a href="contact.html" class="btn-explore">TRABAJEMOS JUNTOS →</a>
+        </section>
     </main>
 
     <!-- Pie de página compartido -->
     <footer class="footer">
-        <p>© 2026 CHARLY. All rights reserved.</p>
+        <p>© 2026 Carlos Ávila. Todos los derechos reservados.</p>
         <div class="social-links">
             <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="mailto:sornozacarlos77@gmail.com">Email</a>
+            <a href="mailto:sornozacarlos77@gmail.com">Correo</a>
+            <!-- Cuando tengas tu número, agrega:
+            <a href="https://wa.me/593XXXXXXXXX" target="_blank" rel="noopener noreferrer">WhatsApp</a> -->
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>

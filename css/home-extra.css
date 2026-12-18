@@ -1,0 +1,139 @@
+/* Estilos para las secciones nuevas de la portada.
+   Se carga DESPUÉS de style.css. Hereda tu fuente y colores. */
+
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.home-section {
+    padding: 5rem 8%;
+}
+
+.section-head {
+    margin-bottom: 2.5rem;
+}
+
+.section-title {
+    margin: 0.4rem 0 0;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* Galería de adelanto */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.work-item {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    color: inherit;
+    text-decoration: none;
+}
+
+.work-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.work-item:hover img,
+.work-item:focus-visible img {
+    transform: scale(1.05);
+}
+
+.work-label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1.5rem 1rem 0.8rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+}
+
+.section-more {
+    margin-top: 2rem;
+    text-align: right;
+}
+
+.text-link {
+    color: inherit;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    font-size: 0.85rem;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+}
+
+/* Servicios */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.service-card {
+    padding: 2rem 1.5rem;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.service-card h3 {
+    margin: 0 0 0.8rem;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+}
+
+.service-card p {
+    margin: 0;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+/* Llamada a la acción */
+.cta-section {
+    text-align: center;
+}
+
+.cta-text {
+    margin: 1rem 0 2rem;
+    opacity: 0.8;
+}
+
+/* Tablet y móvil */
+@media (max-width: 900px) {
+    .works-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-section {
+        padding: 3.5rem 6%;
+    }
+
+    .works-grid {
+        gap: 0.6rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .work-item img {
+        transition: none;
+    }
+}

@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 button.style.borderColor = 'var(--text-main)';
                 button.style.backgroundColor = 'var(--text-main)';
 
-                const filterValue = button.textContent.trim().toLowerCase();
+                const filterValue = (button.dataset.filter || button.textContent).trim().toLowerCase();
 
                 galleryItems.forEach(item => {
                     const category = (item.getAttribute('data-category') || '').toLowerCase();
