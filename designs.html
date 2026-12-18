@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Design | CHARLY.</title>
+  <title>Diseño | CHARLY.</title>
+  <meta name="description" content="Diseño de logotipos, mockups e identidad visual de marca por Charly (Carlos Ávila), Manta, Ecuador. Proyectos Genki y Dara.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,13 +28,13 @@
     </svg>
   </button>
 
-  <nav id="shutter-menu" class="shutter-menu" aria-hidden="true">
+  <nav id="shutter-menu" class="shutter-menu" aria-label="Menú principal" aria-hidden="true">
     <ul class="nav-links">
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="photos.html">PHOTOS</a></li>
-      <li><a href="designs.html">DESIGN</a></li>
-      <li><a href="about.html">ABOUT</a></li>
-      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="index.html">INICIO</a></li>
+      <li><a href="photos.html">FOTOS</a></li>
+      <li><a href="designs.html" class="active" aria-current="page">DISEÑO</a></li>
+      <li><a href="about.html">SOBRE MÍ</a></li>
+      <li><a href="contact.html">CONTACTO</a></li>
     </ul>
   </nav>
 </header>
@@ -42,13 +43,13 @@
   <main class="design-section">
     <div class="design-header">
       <span class="subtitle">PORTAFOLIO</span>
-      <h1 class="design-title">DESIGN</h1>
+      <h1 class="design-title">DISEÑO</h1>
       <p class="description">Mockups, logotipos y piezas de identidad visual.</p>
 
-      <div class="design-filters">
-        <button class="design-filter-btn active" data-filter="all">Todos</button>
-        <button class="design-filter-btn" data-filter="mockup">Mockups</button>
-        <button class="design-filter-btn" data-filter="logo">Logos</button>
+      <div class="design-filters" role="group" aria-label="Filtrar por tipo de pieza">
+        <button type="button" class="design-filter-btn active" data-filter="all">Todos</button>
+        <button type="button" class="design-filter-btn" data-filter="mockup">Mockups</button>
+        <button type="button" class="design-filter-btn" data-filter="logo">Logos</button>
       </div>
     </div>
 
@@ -57,7 +58,7 @@
       <!-- ================= MOCKUPS (.jpg) ================= -->
       <article class="design-card" data-type="mockup" data-desc="Mockup de aplicación visual para Genki en gorra.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (1).jpg" alt="Mockup Genki Gorra" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%281%29.jpg" alt="Mockup de aplicación visual para Genki en gorra" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Genki</span>
@@ -67,7 +68,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de señalética y presencia de marca para Genki.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (2).jpg" alt="Mockup Genki Señalética" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%282%29.jpg" alt="Mockup de señalética y presencia de marca para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Genki</span>
@@ -77,7 +78,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de bolsa de presentación para Dara.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (3).jpg" alt="Mockup Dara Bolsa" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%283%29.jpg" alt="Mockup de bolsa de presentación para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Dara</span>
@@ -87,7 +88,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de caja y empaque para Dara.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (4).jpg" alt="Mockup Dara Caja" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%284%29.jpg" alt="Mockup de caja y empaque para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Dara</span>
@@ -97,7 +98,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de envase/botella para Dara.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (5).jpg" alt="Mockup Dara Botella" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%285%29.jpg" alt="Mockup de envase/botella para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Dara</span>
@@ -107,7 +108,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de taza promocional para Genki.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (6).jpg" alt="Mockup Genki Taza" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%286%29.jpg" alt="Mockup de taza promocional para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Genki</span>
@@ -117,7 +118,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de empaque para Genki.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (7).jpg" alt="Mockup Genki Empaque" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%287%29.jpg" alt="Mockup de empaque para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Genki</span>
@@ -127,7 +128,7 @@
 
       <article class="design-card" data-type="mockup" data-desc="Mockup de detalle sobre tela/seda para Dara.">
         <div class="design-thumb">
-          <img src="assets/images/diseños (8).jpg" alt="Mockup Dara Seda" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%288%29.jpg" alt="Mockup de detalle sobre tela/seda para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Mockup · Dara</span>
@@ -138,7 +139,7 @@
       <!-- ================= LOGOS & VARIANTES (.png) ================= -->
       <article class="design-card" data-type="logo" data-desc="Isotipo / ícono principal de identidad visual para Genki.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (1).png" alt="Logo Genki Ícono" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%281%29.png" alt="Isotipo / ícono principal de identidad visual para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Genki</span>
@@ -148,7 +149,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Versión tipográfica de marca para Genki.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (2).png" alt="Logo Genki Tipográfico" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%282%29.png" alt="Versión tipográfica de marca para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Genki</span>
@@ -158,7 +159,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Logotipo completo con símbolo y rotulación para Genki.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (3).png" alt="Logo Genki Completo" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%283%29.png" alt="Logotipo completo con símbolo y rotulación para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Genki</span>
@@ -168,7 +169,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Variante gráfica de identidad para Genki.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (4).png" alt="Logo Genki Variante" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%284%29.png" alt="Variante gráfica de identidad para Genki" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Genki</span>
@@ -178,7 +179,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Propuesta de logotipo con elemento floral y contorno para Dara.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (9).png" alt="Logo Dara Flor y Rostro" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%289%29.png" alt="Propuesta de logotipo con elemento floral y contorno para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Dara</span>
@@ -188,7 +189,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Variante en línea dorada para Dara.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (10).png" alt="Logo Dara Línea Dorada" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%2810%29.png" alt="Variante en línea dorada para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Dara</span>
@@ -198,7 +199,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Identidad principal Dara Cosmetóloga.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (11).png" alt="Logo Dara Cosmetóloga" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%2811%29.png" alt="Identidad principal Dara Cosmetóloga" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Dara</span>
@@ -208,7 +209,7 @@
 
       <article class="design-card" data-type="logo" data-desc="Versión minimalista de marca para Dara.">
         <div class="design-thumb logo-thumb">
-          <img src="assets/images/diseños (12).png" alt="Logo Dara Minimal" loading="lazy">
+          <img src="assets/images/dise%C3%B1os%20%2812%29.png" alt="Versión minimalista de marca para Dara" loading="lazy" decoding="async">
         </div>
         <div class="design-meta">
           <span class="design-tag">Logo · Dara</span>
@@ -223,10 +224,11 @@
   <footer class="footer">
     <p>© 2026 Carlos Ávila. Todos los derechos reservados.</p>
     <div class="social-links">
-      <a href="https://instagram.com/charly.ph.arg" target="_blank">Instagram</a>
+      <a href="https://www.instagram.com/charly.ph.arg/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="mailto:sornozacarlos77@gmail.com">Correo</a>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
